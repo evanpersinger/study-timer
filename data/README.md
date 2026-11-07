@@ -41,12 +41,10 @@ The file contains all days organized by date:
 - **Automatic Updates**: Data is updated automatically when you complete study sessions
 - **Partial Session Tracking**: If you reset or start the break early, the partial study time is automatically added
 - **Data Persistence**: All data is saved automatically and persists between app sessions
-- **Real-time Display**: Your current day's progress is shown live in the app interface
 - **Automatic Loading**: Data is loaded automatically when you start the app
 
 ## Viewing Your Data
 
-- View your progress in real-time on the Study Timer app's main interface
 - The data.json file can be opened directly to view all historical data
 - Each date entry represents one day of study activity
 
