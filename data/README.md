@@ -54,7 +54,7 @@ The file contains all days organized by date:
 Your study data is valuable! Consider backing up your `data.json` file regularly:
 ```bash
 # Create a backup
-cp data/data.json data/data_backup_$(date +%Y%m%d).json
+cp data/data.json data/data.json.backup-$(date +%Y%m%d)
 ```
 
 ### Reset Your Data
