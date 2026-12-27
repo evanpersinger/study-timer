@@ -39,7 +39,7 @@ The file contains all days organized by date:
 - **Daily Reset**: Each day starts fresh with 0 sessions and 0 minutes
 - **Historical Data**: Previous days' data is preserved in the same file
 - **Automatic Updates**: Data is updated automatically when you complete study sessions
-- **Partial Session Tracking**: If you reset or start the break early, the partial study time is automatically added
+- **Partial Session Tracking**: If you reset, switch presets, start the break early, or close the app, the partial study time is automatically added
 - **Data Persistence**: All data is saved automatically and persists between app sessions
 - **Automatic Loading**: Data is loaded automatically when you start the app
 
