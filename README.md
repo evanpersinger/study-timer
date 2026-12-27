@@ -5,7 +5,7 @@ A Pomodoro-style study timer built with Python and tkinter, with an optional 40H
 ## Features
 
 - Two presets: 25 min study / 5 min break, 50 min study / 10 min break
-- Dual display: current countdown on the left, next session length on the right
+- Dual display: study timer on the left, break timer on the right
 - 40Hz binaural beat plays during study sessions and stops when they end. The "40hz Beat: On/Off" button (top right) toggles it, even mid-session
 - Manual control: nothing auto-starts, you click Start Break and Start Study yourself
 - Session tracking: partial sessions count as decimals (0.5 is half a session) alongside total study time
